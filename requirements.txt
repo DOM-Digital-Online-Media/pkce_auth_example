@@ -1,5 +1,5 @@
 appdirs==1.4.3
-Authlib==0.15.3
+Authlib==1.9.1
 CacheControl==0.12.6
 certifi==2019.11.28
 cffi==1.14.5
